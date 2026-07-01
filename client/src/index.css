@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* AL WAHEED STORES design tokens — see docs/ALWAHEED_STORES_BUILD_BRIEF.md Section 3 */
+  --color-ink: #121212;
+  --color-ivory: #F8F4EC;
+  --color-gold: #C9A659;
+  --color-gold-soft: #E3CD9A;
+  --color-maroon: #7E2A3B;
+  --color-charcoal: #2A2422;
+  --color-line: #E7DCC9;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+}
